@@ -1,0 +1,6 @@
+{
+  "name": "Weather Dashboard",
+  "description": "A highly responsive full-stack weather dashboard featuring real-time reporting, hourly forecast carousels, 7-day trends, and custom saved favorites. Supports guest, user, and admin roles with audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
